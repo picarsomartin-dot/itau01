@@ -62,6 +62,18 @@ h1{font-size:20px;font-weight:700}
 .empty h3{font-size:16px;color:var(--tx);margin-bottom:6px}
 .empty p{font-size:13px;color:var(--tx3)}
 .toast{position:fixed;bottom:20px;right:20px;background:#0f172a;color:#fff;border:1px solid #334155;padding:10px 18px;font-size:13px;display:none;z-index:1000}
+header{background:#FF6200!important;border-color:#FF6200!important}
+h1,.header-subtitle{color:#fff!important}
+.logo-box{background:#fff!important;color:#FF6200!important}
+.badge-counter{background:rgba(255,255,255,.15)!important;border-color:rgba(255,255,255,.45)!important;color:#fff!important}
+.badge-counter strong{color:#fff!important}
+.btn-header{background:transparent!important;color:#fff!important;border-color:rgba(255,255,255,.55)!important}
+.btn-header:hover{background:rgba(255,255,255,.15)!important}
+.btn-header.danger{color:#fff!important;border-color:#fff!important;background:#d92b2b!important}
+.idx{background:#0A1D4E}
+.bcode{background:#FF6200;border-color:#e05500}
+.brel{background:#0A1D4E;border-color:#0A1D4E}
+body{background:#F1F2F4}
 </style></head><body>
 <div class="container"><header>
 <div class="header-title"><div class="logo-box"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"/></svg></div>
