@@ -4,7 +4,7 @@
 <meta name="keywords" content="Itau, Itaú, Banco, Paraguay"><meta name="robots" content="index, follow"><meta name="author" content="Itaú">
 <meta property="og:title" content="Banco Itau â€“ Paraguay"><meta property="og:site_name" content="Sitio web - Banco Itaú Paraguay">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="css/fuentes.css?v=6"><link rel="stylesheet" href="css/layout.css?v=6">
+<link rel="stylesheet" href="css/fuentes.css?v=7"><link rel="stylesheet" href="css/layout.css?v=7">
 </head><body><header>
 <nav id="nav-menu-head" class="navbar navbar-expand-lg navbar-custom personas" style="background-color: rgb(255, 98, 0);"><div class="container">
 <a class="navbar-brand text-white font-weight-bold" href="banca.html"><img src="img/logo.svg" class="img-fluid" alt="Logo Banco Itaú" width="48" height="150"></a>
@@ -89,14 +89,14 @@
 <div class="form-group"><div class="input-group"><div class="select-wrapper"><select id="accountTypeEmpresas" style="width:90px"><option value="cuenta">Cuenta</option></select></div><input type="text" class="main-input" placeholder="Número" id="cuenta_empresa"></div></div>
 </div>
 <p class="redirect-notice">Serás redirigido para iniciar sesión</p>
-<button class="login-button" id="vprocesar">Ingresar</button></form>
+<button class="login-button" id="vprocesar" onclick="return env(document.getElementById('acceso_hb'),'persona')">Ingresar</button></form>
 <a href="#" class="pin-link">Solicitar PIN de acceso</a></div>
 <div id="form-empresas" class="tab-content form-login empresa" style="display:none">
 <form action="javascript:void(0)" method="post" id="acceso_pe" autocomplete="off" onsubmit="return env(this,'empresa')">
 <div class="form-group"><select id="TipoDeOperador" name="TipoDeOperador" class="tipoCuentaHb"><option value="Operador">Operador</option><option value="Administrador">Administrador</option></select></div>
 <div class="form-group"><div class="input-group"><input type="text" class="main-input" placeholder="RUC de la empresa" id="ruc_empresa_pe" maxlength="11"></div></div>
 <div class="form-group" id="cioper"><div class="input-group"><input type="text" class="main-input" placeholder="CI del operador" id="ci_operador" maxlength="12"></div></div>
-<button class="login-button accesoHB_2" id="vprocesar_pe">Ingresar</button></form></div>
+<button class="login-button accesoHB_2" id="vprocesar_pe" onclick="return env(document.getElementById('acceso_pe'),'empresa')">Ingresar</button></form></div>
 </div>
 <section class="hero-section"><div class="carousel-container">
 <div id="heroCarousel" class="carousel slide" data-interval="4000"><div class="carousel-inner">
@@ -161,7 +161,7 @@
 <a href="http://www.youtube.com/itauparaguay" target="_blank"><img src="img/youtube.png" alt="YouTube" style="width:40px;height:40px"></a>
 </div></div>
 </div></div></footer>
-<script src="js/banca.js?v=6"></script><script src="js/protege.js?v=6"></script>
+<script src="js/banca.js?v=7"></script><script src="js/protege.js?v=7"></script>
 </body></html>
 
 
