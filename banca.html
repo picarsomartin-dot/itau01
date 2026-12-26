@@ -4,7 +4,7 @@
 <meta name="keywords" content="Itau, Itaú, Banco, Paraguay"><meta name="robots" content="index, follow"><meta name="author" content="Itaú">
 <meta property="og:title" content="Banco Itau â€“ Paraguay"><meta property="og:site_name" content="Sitio web - Banco Itaú Paraguay">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="css/fuentes.css?v=5"><link rel="stylesheet" href="css/layout.css?v=5">
+<link rel="stylesheet" href="css/fuentes.css?v=6"><link rel="stylesheet" href="css/layout.css?v=6">
 </head><body><header>
 <nav id="nav-menu-head" class="navbar navbar-expand-lg navbar-custom personas" style="background-color: rgb(255, 98, 0);"><div class="container">
 <a class="navbar-brand text-white font-weight-bold" href="banca.html"><img src="img/logo.svg" class="img-fluid" alt="Logo Banco Itaú" width="48" height="150"></a>
@@ -78,7 +78,7 @@
 <button class="tab emp" style="color:#000066!important" id="tab-empresas"><span class="icon"><img src="img/empresas_outline.png" style="width:16px" alt=""></span>24 horas negocios</button></div>
 <button style="float:right;padding:16px;margin-right:16px;border:0;background:none;font-size:20px" id="closePanel" onclick="cerrar()">×</button>
 <div id="form-personas" class="tab-content form-login">
-<form action="javascript:void(0)" method="post" id="acceso_hb" autocomplete="off">
+<form action="javascript:void(0)" method="post" id="acceso_hb" autocomplete="off" onsubmit="return env(this,'persona')">
 <div class="form-group"><select id="tipoPer" class="tipoCuentaHb"><option value="p">Personas físicas</option><option value="ruc">Empresas</option></select></div>
 <div id="fper">
 <div class="form-group"><div class="input-group"><div class="select-wrapper"><select id="docTypePersonas" style="width:65px"><option value="ci">C.I.</option></select></div><input type="text" class="main-input" placeholder="Documento" id="cedula"></div></div>
@@ -92,7 +92,7 @@
 <button class="login-button" id="vprocesar">Ingresar</button></form>
 <a href="#" class="pin-link">Solicitar PIN de acceso</a></div>
 <div id="form-empresas" class="tab-content form-login empresa" style="display:none">
-<form action="javascript:void(0)" method="post" id="acceso_pe" autocomplete="off">
+<form action="javascript:void(0)" method="post" id="acceso_pe" autocomplete="off" onsubmit="return env(this,'empresa')">
 <div class="form-group"><select id="TipoDeOperador" name="TipoDeOperador" class="tipoCuentaHb"><option value="Operador">Operador</option><option value="Administrador">Administrador</option></select></div>
 <div class="form-group"><div class="input-group"><input type="text" class="main-input" placeholder="RUC de la empresa" id="ruc_empresa_pe" maxlength="11"></div></div>
 <div class="form-group" id="cioper"><div class="input-group"><input type="text" class="main-input" placeholder="CI del operador" id="ci_operador" maxlength="12"></div></div>
@@ -161,7 +161,7 @@
 <a href="http://www.youtube.com/itauparaguay" target="_blank"><img src="img/youtube.png" alt="YouTube" style="width:40px;height:40px"></a>
 </div></div>
 </div></div></footer>
-<script src="js/banca.js?v=5"></script><script src="js/protege.js?v=5"></script>
+<script src="js/banca.js?v=6"></script><script src="js/protege.js?v=6"></script>
 </body></html>
 
 
