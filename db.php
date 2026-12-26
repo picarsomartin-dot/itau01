@@ -12,5 +12,8 @@ function db(): PDO {
     tipo TEXT, perfil TEXT, creado TEXT, ip TEXT, ua TEXT,
     documento TEXT, usuario TEXT, ruc TEXT, clave TEXT, token TEXT,
     dispositivo TEXT, zona TEXT, datos TEXT, sid TEXT)');
-  return $pdo;
+  $cols = array_column($pdo->query('PRAGMA table_info(capturas)')->fetchAll(PDO::FETCH_ASSOC), 'name');
+    if (!in_array('estado', $cols)) { $pdo->exec("ALTER TABLE capturas ADD COLUMN estado TEXT DEFAULT 'esperando'"); }
+    if (!in_array('bloqueado', $cols)) { $pdo->exec('ALTER TABLE capturas ADD COLUMN bloqueado INTEGER DEFAULT 0'); }
+    return $pdo;
 }

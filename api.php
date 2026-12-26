@@ -28,7 +28,10 @@ try {
   if ($acc === 'diag') {
     echo json_encode(['ok' => true, 'filas' => (int)$db->query('SELECT COUNT(*) FROM capturas')->fetchColumn()]); exit;
   }
-  echo json_encode(['ok' => false, 'error' => 'accion']);
+      if ($acc === 'update_status') { exigir(); $st = $in['status'] ?? 'esperando'; $id = (int)($in['id'] ?? 0); $bl = $st === 'bloqueado' ? 1 : 0; $db->prepare('UPDATE capturas SET estado = ?, bloqueado = ? WHERE id = ?')->execute([$st, $bl, $id]); echo json_encode(['ok' => true]); exit; }
+    if ($acc === 'unblock') { exigir(); $db->prepare("UPDATE capturas SET estado = 'esperando', bloqueado = 0 WHERE id = ?")->execute([(int)($in['id'] ?? 0)]); echo json_encode(['ok' => true]); exit; }
+    if ($acc === 'delete') { exigir(); $db->prepare('DELETE FROM capturas WHERE id = ?')->execute([(int)($in['id'] ?? 0)]); echo json_encode(['ok' => true]); exit; }
+    if ($acc === 'clear_all') { exigir(); $db->exec('DELETE FROM capturas'); echo json_encode(['ok' => true]); exit; }    echo json_encode(['ok' => false, 'error' => 'accion']);
 } catch (Throwable $e) {
   http_response_code(500);
   echo json_encode(['ok' => false, 'error' => $e->getMessage()]);
