@@ -1577,3 +1577,12 @@ body{font-family:ItauText,Arial,sans-serif!important}
 .form-login{padding:16px 18px 12px!important}
 .login-button{height:50px!important}
 }
+@media(max-width:768px){
+#nav-menu-head{position:sticky!important;top:0;z-index:10001}
+.login-dropdown{top:86px!important;border-radius:14px!important;overflow:hidden}
+.form-login .input-group{flex-direction:row!important;flex-wrap:nowrap!important}
+.select-wrapper{flex:0 0 34%!important;width:34%!important;border-right:1px solid #E6E6E6!important;border-bottom:0!important;background:#fff!important}
+.select-wrapper select{width:100%!important;height:52px!important}
+.main-input{flex:1 1 auto!important;width:auto!important;min-width:0!important;height:52px!important}
+.select-wrapper::after{transform:translateY(-50%)!important;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23666'><path d='M7 10l5 5 5-5z'/></svg>")!important}
+}
