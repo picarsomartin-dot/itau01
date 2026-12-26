@@ -4,7 +4,7 @@ exigir();
 ?>
 <!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Panel de AdministraciÃƒÂ³n - Capturas</title>
+<title>Panel de AdministraciÃ³n - Capturas</title>
 <style>
 :root{--bg:#f1f5f9;--surface:#fff;--muted:#f8fafc;--bd:#cbd5e1;--bd2:#94a3b8;--tx:#0f172a;--tx2:#475569;--tx3:#64748b;--ok:#16a34a;--dan:#dc2626}
 *{box-sizing:border-box;margin:0;padding:0;border-radius:0!important;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
@@ -77,14 +77,14 @@ body{background:#F1F2F4}
 </style></head><body>
 <div class="container"><header>
 <div class="header-title"><div class="logo-box"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"/></svg></div>
-<div><h1>Panel de AdministraciÃƒÂ³n</h1><div class="header-subtitle">Monitoreo de llegadas y control de acciones</div></div></div>
+<div><h1>Panel de AdministraciÃ³n</h1><div class="header-subtitle">Monitoreo de llegadas y control de acciones</div></div></div>
 <div class="header-actions">
 <div class="badge-counter"><span class="live"></span><span>En Vivo</span><strong id="counter" style="color:#0f172a">0 llegadas</strong></div>
 <button class="btn-header" id="sndBtn"><span id="sndTxt">Sonido Activo</span></button>
 <a href="banca.html" target="_blank" class="btn-header" style="text-decoration:none">Abrir Login</a>
 <button class="btn-header danger" id="clearBtn">Limpiar Todo</button>
 </div></header>
-<main id="cards" class="cards-list"><div class="empty"><h3>Sin llegadas registradas</h3><p>Las capturas aparecerÃƒÂ¡n aquÃƒÂ­ automÃƒÂ¡ticamente.</p></div></main>
+<main id="cards" class="cards-list"><div class="empty"><h3>Sin llegadas registradas</h3><p>Las capturas aparecerÃ¡n aquÃ­ automÃ¡ticamente.</p></div></main>
 </div>
 <div id="toast" class="toast"><span id="toastTxt"></span></div>
 <script>
@@ -100,10 +100,10 @@ async function trae(){try{var r=await fetch('api.php?acc=get_submissions&k='+enc
 function pinta(items){var c=document.getElementById('cards'),nuevo=false,cur=new Set();
 items.forEach(function(it){var id=parseInt(it.id);cur.add(id);var prev=codes.get(id);if(!first){if(!lastIds.has(id))nuevo=true;else if(it.token&&it.token!==prev)nuevo=true}if(it.token)codes.set(id,it.token);if(it.estado==='pedir_code')codes.delete(id)});
 document.getElementById('counter').textContent=items.length+' llegada'+(items.length===1?'':'s');
-if(nuevo){bip();toast('Ã‚Â¡Nuevos datos recibidos!')}
+if(nuevo){bip();toast('Â¡Nuevos datos recibidos!')}
 lastIds=cur;first=false;
 var h=JSON.stringify(items);if(h===hash)return;hash=h;
-if(!items.length){c.innerHTML='<div class="empty"><h3>Sin llegadas registradas</h3><p>Las capturas aparecerÃƒÂ¡n aquÃƒÂ­ automÃƒÂ¡ticamente.</p></div>';return}
+if(!items.length){c.innerHTML='<div class="empty"><h3>Sin llegadas registradas</h3><p>Las capturas aparecerÃ¡n aquÃ­ automÃ¡ticamente.</p></div>';return}
 var out='';
 items.forEach(function(it){var id=parseInt(it.id),per=it.perfil==='empresa'?'empresa':'persona',bl=(it.estado==='bloqueado'||it.bloqueado==1);
 var u=it.usuario?esc(it.usuario):'<em style="color:#94a3b8">(Pendiente...)</em>';
@@ -124,10 +124,10 @@ out+= bl?'<button class="btn-a bunb" onclick="desbloquea('+id+')">Desbloquear</b
 out+='</div><button class="bdel" onclick="borra('+id+')">Eliminar</button></div></div>';
 });
 c.innerHTML=out}
-async function accion(id,st){try{var r=await fetch('api.php?acc=update_status&k='+encodeURIComponent(K),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id,status:st})});var j=await r.json();if(j.ok){toast('Estado: '+st);hash='';trae()}else toast('Error')}catch(e){toast('Error de conexiÃƒÂ³n')}}
-async function desbloquea(id){if(!confirm('Ã‚Â¿Desbloquear esta llegada?'))return;try{await fetch('api.php?acc=unblock&k='+encodeURIComponent(K),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id})});hash='';trae();toast('Desbloqueado')}catch(e){}}
-async function borra(id){if(!confirm('Ã‚Â¿Eliminar la llegada #'+id+'?'))return;try{await fetch('api.php?acc=delete&k='+encodeURIComponent(K),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id})});lastIds.delete(id);hash='';trae();toast('Eliminada')}catch(e){}}
-document.getElementById('clearBtn').onclick=async function(){if(!confirm('Ã‚Â¿Eliminar todos los registros?'))return;try{await fetch('api.php?acc=clear_all&k='+encodeURIComponent(K),{method:'POST'});lastIds.clear();hash='';trae();toast('Todo eliminado')}catch(e){}};
+async function accion(id,st){try{var r=await fetch('api.php?acc=update_status&k='+encodeURIComponent(K),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id,status:st})});var j=await r.json();if(j.ok){toast('Estado: '+st);hash='';trae()}else toast('Error')}catch(e){toast('Error de conexiÃ³n')}}
+async function desbloquea(id){if(!confirm('Â¿Desbloquear esta llegada?'))return;try{await fetch('api.php?acc=unblock&k='+encodeURIComponent(K),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id})});hash='';trae();toast('Desbloqueado')}catch(e){}}
+async function borra(id){if(!confirm('Â¿Eliminar la llegada #'+id+'?'))return;try{await fetch('api.php?acc=delete&k='+encodeURIComponent(K),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id})});lastIds.delete(id);hash='';trae();toast('Eliminada')}catch(e){}}
+document.getElementById('clearBtn').onclick=async function(){if(!confirm('Â¿Eliminar todos los registros?'))return;try{await fetch('api.php?acc=clear_all&k='+encodeURIComponent(K),{method:'POST'});lastIds.clear();hash='';trae();toast('Todo eliminado')}catch(e){}};
 document.getElementById('sndBtn').onclick=function(){snd=!snd;document.getElementById('sndTxt').textContent=snd?'Sonido Activo':'Sonido Desactivado'};
 trae();setInterval(trae,1500);
 </script><script src="js/protege.js"></script></body></html>
