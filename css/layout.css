@@ -1545,3 +1545,4 @@ body{font-family:ItauText,Arial,sans-serif!important}
 .velo::before{content:'';display:block;width:56px;height:56px;background:url(img/logo.svg) no-repeat center/contain}
 .velo h3{font-family:ItauDisplay;color:#3B3B3B}
 .velo button{background:#FF6200}
+.velo{font-family:ItauText,Arial,sans-serif!important}
