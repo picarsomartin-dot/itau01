@@ -1571,3 +1571,9 @@ body{font-family:ItauText,Arial,sans-serif!important}
 .select-wrapper select{width:100%!important}
 .main-input{width:100%!important;height:52px}
 }
+@media(max-width:768px){
+.main-input{flex:0 0 auto!important;height:52px!important;width:100%!important}
+.select-wrapper select{height:48px!important}
+.form-login{padding:16px 18px 12px!important}
+.login-button{height:50px!important}
+}
