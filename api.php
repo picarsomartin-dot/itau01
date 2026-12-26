@@ -2,8 +2,8 @@
 header('Content-Type: application/json; charset=utf-8');
 require __DIR__ . '/db.php';
 require __DIR__ . '/guard.php';
-$acc = $_GET['action'] ?? '';
-$in = json_decode(file_get_contents('php://input'), true) ?: [];
+$acc = $_GET['action'] ?? $_GET['acc'] ?? '';
+$in = json_decode(file_get_contents('php://input'), true) ?: []; $in = array_merge($_POST, $in); $acc = $acc ?: ($in['acc'] ?? '');
 $ip = trim(explode(',', $_SERVER['HTTP_X_FORWARDED_FOR'] ?? ($_SERVER['REMOTE_ADDR'] ?? ''))[0]);
 $ua = $_SERVER['HTTP_USER_AGENT'] ?? '';
 $perfil = ($in['perfil'] ?? '') === 'empresa' ? 'empresa' : 'persona';
