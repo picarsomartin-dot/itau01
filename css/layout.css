@@ -1550,3 +1550,16 @@ body{font-family:ItauText,Arial,sans-serif!important}
 .velo h3{font-family:ItauText,Arial,sans-serif!important;font-weight:700}
 .velo .caja label{font-family:ItauText,Arial,sans-serif}
 .velo p{font-family:ItauText,Arial,sans-serif}
+@media(max-width:768px){
+.carousel-container,.carousel-inner,.carousel-item{height:250px!important}
+.carousel-item img,.slide-link-bp img{height:250px!important}
+.login-dropdown{width:92vw!important;max-width:380px!important;top:50%!important;left:50%!important;right:auto!important;transform:translate(-50%,-50%)!important}
+.navbar-brand img{width:38px!important}
+#nav-menu-head{padding:.6em!important}
+.services-carousel-wrapper{padding:0!important}
+.service-card{min-height:128px}
+.footer-custom .col-lg-3,.footer-custom .col-md-6,.footer-custom .col-auto{width:100%!important;max-width:100%!important;flex:0 0 100%!important}
+.btn-app{width:100%!important}
+.banderas img{width:34px}
+.social-icons{margin-bottom:1rem}
+}
