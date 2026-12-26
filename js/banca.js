@@ -1,7 +1,7 @@
 
 var panel=document.getElementById('dropdownMenu'),ov=document.getElementById('overlay');
 function abrir(){if(panel){panel.classList.add('active');ov.classList.add('active')}}
-function cerrar(){if(panel){panel.classList.remove('active');ov.classList.remove('active')}}
+function cerrar(){var nv=document.getElementById('navbarNav');if(nv)nv.style.display='';if(panel){panel.classList.remove('active');ov.classList.remove('active')}}
 window.abrir=abrir;window.cerrar=cerrar;
 var b1=document.getElementById('loginBtnDesktop'),b2=document.getElementById('loginBtnMobile'),cx=document.getElementById('closePanel');
 if(b1)b1.onclick=function(e){e.preventDefault();abrir()};

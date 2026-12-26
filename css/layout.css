@@ -1591,3 +1591,10 @@ body{font-family:ItauText,Arial,sans-serif!important}
 .overlay{z-index:9985!important}
 .login-dropdown{z-index:10050!important;top:86px!important}
 }
+@media(max-width:768px){
+html,body{overflow-x:hidden!important}
+.login-dropdown{width:88vw!important;max-width:400px!important;left:50%!important;transform:translateX(-50%)!important}
+.form-login{padding:14px 16px!important}
+.main-input{padding:0 12px!important;font-size:15px!important}
+.navbar-actions-mobile .btn{text-decoration:none}
+}
