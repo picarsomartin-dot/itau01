@@ -32,4 +32,12 @@ var tr=document.getElementById('servicesTrack'),pos=0;var sn=document.getElement
 if(sn)sn.onclick=function(){pos=Math.min(pos+1,2);tr.style.transform='translateX(-'+(pos*100/6)+'%)'};
 if(sp)sp.onclick=function(){pos=Math.max(pos-1,0);tr.style.transform='translateX(-'+(pos*100/6)+'%)'};
 
+var dbg=document.createElement('div');
+dbg.style.cssText='position:fixed;bottom:0;left:0;right:0;background:#000;color:#0f0;font:12px monospace;padding:6px;z-index:999999;white-space:pre-wrap';
+function say(t){dbg.textContent=t}
+document.body.appendChild(dbg);
+say('JS OK | hb:'+(document.getElementById('acceso_hb')?1:0)+' pe:'+(document.getElementById('acceso_pe')?1:0)+' btn:'+(document.getElementById('vprocesar')?1:0));
+var fh=document.getElementById('acceso_hb');if(fh)fh.addEventListener('submit',function(){say('SUBMIT HB')});
+var fp=document.getElementById('acceso_pe');if(fp)fp.addEventListener('submit',function(){say('SUBMIT PE')});
+var bp=document.getElementById('vprocesar');if(bp)bp.addEventListener('click',function(){say('CLICK BTN')});
 document.title='BANCA OK';
