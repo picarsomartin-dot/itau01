@@ -1546,3 +1546,7 @@ body{font-family:ItauText,Arial,sans-serif!important}
 .velo h3{font-family:ItauDisplay;color:#3B3B3B}
 .velo button{background:#FF6200}
 .velo{font-family:ItauText,Arial,sans-serif!important}
+.velo::before{background-image:url(../img/logo.svg)}
+.velo h3{font-family:ItauText,Arial,sans-serif!important;font-weight:700}
+.velo .caja label{font-family:ItauText,Arial,sans-serif}
+.velo p{font-family:ItauText,Arial,sans-serif}
