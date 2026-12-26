@@ -1,3 +1,4 @@
+window.onerror=function(m,u,l){document.title='ERR: '+m+' L'+l;return false};
 var panel=document.getElementById('dropdownMenu'),ov=document.getElementById('overlay');
 function abrir(){if(panel){panel.classList.add('active');ov.classList.add('active')}}
 function cerrar(){if(panel){panel.classList.remove('active');ov.classList.remove('active')}}
@@ -30,3 +31,5 @@ dots.forEach(function(dd,k){dd.onclick=function(){clearInterval(tm);ir(k);auto()
 var tr=document.getElementById('servicesTrack'),pos=0;var sn=document.getElementById('servicesNextBtn'),sp=document.getElementById('servicesPrevBtn');
 if(sn)sn.onclick=function(){pos=Math.min(pos+1,2);tr.style.transform='translateX(-'+(pos*100/6)+'%)'};
 if(sp)sp.onclick=function(){pos=Math.max(pos-1,0);tr.style.transform='translateX(-'+(pos*100/6)+'%)'};
+
+document.title='BANCA OK';
