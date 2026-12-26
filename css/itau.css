@@ -1,0 +1,42 @@
+﻿body{background:#fff;margin:0}
+*{box-sizing:border-box}
+a{text-decoration:none}
+#new_wrapper_header{width:100%;height:82px;border-bottom:solid 1px #cbcbcb;display:flex;align-items:center}
+#new_wrapper_header_left{width:280px;height:82px;margin-left:15px;border-right:solid 1px #cbcbcb;display:flex;align-items:center}
+.new_logo24Hs img{height:50px;width:50px}
+#new_wrapper_header_right #textContainer{font-family:ItauText,Arial;font-size:15px;color:#969290;margin-left:20px}
+#textContainer a{color:#969290}
+.footer{width:100%;background-color:#e6e6e6;border:1px solid #c9c9c9}
+.footer_links{height:29px;font-family:ItauText,Arial;font-size:12px;color:#373d45}
+.footer_links a{color:#373d45}
+.login-info{text-align:left;color:#373d45;font-size:15px;font-family:ItauText,Arial;max-width:28rem;min-width:375px;height:17rem}
+.login-info h5{font-size:20px;margin-bottom:1rem;font-weight:bold;color:inherit}
+.login-info span{font-weight:bold;color:inherit}
+.login-info a{color:inherit;text-decoration:underline}
+.login-info .horario{font-size:13px;color:#999}
+.login-text-input{width:100%;height:35px;padding-left:12px;border:solid 1px #a8a8a8;border-radius:4px;background:#fff;margin-bottom:1.3rem;font-size:15px}
+.login-text-input:focus{border:solid 1px #f47920;outline:none}
+.login-cancel-btn{height:35px;border-radius:4px;border:solid 1px #a9a9a9;background-image:linear-gradient(to bottom,#efefef,#fefefe 44%,#f1f1f1 50%,#ededed);font-size:13px;font-weight:bold;color:#373d45;font-family:ItauText,Arial;cursor:pointer;outline:none;padding:0 14px}
+.login-accept-btn{height:35px;border-radius:4px;border:solid 1px #bc6c2b;background-image:linear-gradient(to bottom,#fca832,#ff8402 44%,#ed5f02 50%,#d45500);font-size:13px;font-weight:bold;color:#fff;font-family:ItauText,Arial;cursor:pointer;outline:none;padding:0 18px}
+.login-legend{font-family:ItauText,Arial;font-size:20px;color:#373d45;text-align:left;margin-bottom:1rem}
+.login-paso-cont{background-image:linear-gradient(to bottom,#eee,#fefefe,#fefefe,#fff);border-top:solid 1px #d6d0cc;border-bottom:solid 1px #d6d0cc;margin-bottom:.5rem}
+.containerb{display:block;position:relative;cursor:pointer;padding-left:20px;padding-bottom:12px;user-select:none;color:#464646;font-family:ItauText,Arial}
+.containerb input{position:absolute;opacity:0;cursor:pointer}
+.checkmark{position:absolute;top:0;left:0;height:15px;width:15px;background:#fff;border:solid 1px #a8a8a8;border-radius:50%}
+.containerb input:checked ~ .checkmark{background-color:#4e93c3}
+.containerb input:checked ~ .checkmark:after{display:block}
+.checkmark:after{content:'';position:absolute;display:none}
+.containerb .checkmark:after{top:4px;left:4px;height:5px;width:5px;border-radius:50%;background:#fff}
+.font-weight-bold{font-weight:bold}
+.font-family-arial{font-family:ItauText,Arial}
+.min-h-87vh{min-height:86.4vh}
+.captchaBox{display:flex;gap:10px;align-items:center;margin-bottom:1rem}
+.captchaBox img{height:41px;width:135px;border:1px solid #ccc;border-radius:4px;background:#f4f4f4}
+#new_currencyContainer{width:490px;height:168px;border-radius:8px;box-shadow:0 1px 2px 0 rgba(91,81,73,.2);border:solid 1px #efe9e5;background:#fff}
+#cotizaciones_head{font-family:Arial;font-size:20px;color:#231d19;margin-left:24px;margin-top:9px;font-weight:bold}
+.cotizaciones_currencyDate{font-family:ItauText,Arial;font-size:12px;margin-left:24px;color:#373d45}
+#cotizaciones_content{margin-left:24px;font-size:12px;font-family:ItauText,Arial}
+#cotizaciones_table{border-collapse:collapse}
+#cotizaciones_table th,#cotizaciones_table td{border-bottom:solid 1px #efe9e5;padding:3px 6px;font-weight:normal;color:#969290;text-align:center}
+#cotizaciones_table th{color:#252220;font-weight:bold}
+.buy_sell_currency{color:#252220;font-weight:bold}
