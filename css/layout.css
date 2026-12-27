@@ -1642,3 +1642,5 @@ body.panel-on .navbar-collapse{display:none!important}
 .select-wrapper select{width:100%!important;height:56px!important;border:0!important}
 .main-input{flex:1 1 auto!important;min-width:0!important;width:auto!important;height:56px!important;background:#fff!important;border:0!important;padding:0 14px!important;cursor:text!important;color:#3B3B3B!important;font-size:16px!important}
 }
+.aviso{font-size:14px;line-height:1.35;color:#3B3B3B;text-align:center;font-weight:700;margin:6px 0 14px;font-family:ItauText,Arial,sans-serif}
+#form-personas .main-input,#form-empresas .main-input{background:#fff!important}

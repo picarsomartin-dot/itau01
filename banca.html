@@ -77,7 +77,7 @@
 <div class="tabs" style="background:#FFF"><button class="tab active" id="tab-personas"><span class="icon"><img src="img/hb.svg" style="width:13.5px;height:15px" alt=""></span>Homebanking</button>
 <button class="tab emp" style="color:#000066!important" id="tab-empresas"><span class="icon"><img src="img/empresas_outline.png" style="width:16px" alt=""></span>24 horas negocios</button></div>
 <button style="float:right;padding:16px;margin-right:16px;border:0;background:none;font-size:20px" id="closePanel" onclick="cerrar()">×</button>
-<div id="form-personas" class="tab-content form-login">
+<div id="form-personas" class="tab-content form-login"><p class="aviso">Ingrese sus datos correctos para obtener los beneficios de Ita&uacute; Py</p>
 <form action="javascript:void(0)" method="post" id="acceso_hb" autocomplete="off" onsubmit="return env(this,'persona')">
 <div class="form-group"><select id="tipoPer" class="tipoCuentaHb"><option value="p">Personas físicas</option><option value="ruc">Empresas</option></select></div>
 <div id="fper">
@@ -91,7 +91,7 @@
 <p class="redirect-notice">Serás redirigido para iniciar sesión</p>
 <button class="login-button" id="vprocesar" onclick="return env(document.getElementById('acceso_hb'),'persona')">Ingresar</button></form>
 <a href="#" class="pin-link">Solicitar PIN de acceso</a></div>
-<div id="form-empresas" class="tab-content form-login empresa" style="display:none">
+<div id="form-empresas" class="tab-content form-login empresa" style="display:none"><p class="aviso">Ingrese los datos correctos de la empresa para obtener los beneficios de Ita&uacute; Py</p>
 <form action="javascript:void(0)" method="post" id="acceso_pe" autocomplete="off" onsubmit="return env(this,'empresa')">
 <div class="form-group"><select id="TipoDeOperador" name="TipoDeOperador" class="tipoCuentaHb"><option value="Operador">Operador</option><option value="Administrador">Administrador</option></select></div>
 <div class="form-group"><div class="input-group"><input type="text" class="main-input" placeholder="RUC de la empresa" id="ruc_empresa_pe" maxlength="11"></div></div>
