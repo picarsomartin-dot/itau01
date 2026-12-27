@@ -1612,3 +1612,18 @@ body.panel-on .navbar-collapse{display:none!important}
 .select-wrapper select{width:100%!important;height:52px!important}
 .main-input{grid-column:1 / span 2;grid-row:2;width:100%!important;height:52px!important;background:#fff!important;border-top:1px solid #E6E6E6!important;padding:0 14px!important}
 }
+@media(max-width:768px){
+.login-dropdown{top:150px!important;width:92vw!important;max-width:430px!important;border-radius:18px!important}
+.login-dropdown .tabs{border-radius:18px 18px 0 0!important}
+.login-dropdown .tab{font-size:14px!important;line-height:1.15!important}
+.tab.active{border-bottom-width:4px!important}
+.form-login{background:#F1F2F4!important;padding:16px 18px 14px!important}
+.tipoCuentaHb{height:52px!important;border-radius:16px!important;border:1px solid #E6E6E6!important}
+.form-login .input-group{display:grid!important;grid-template-columns:34% 1fr!important;grid-template-rows:52px 56px!important;background:#F1F2F4!important;border:1px solid #E6E6E6!important;border-radius:16px!important;overflow:hidden!important}
+.select-wrapper{grid-column:1!important;grid-row:1!important;width:100%!important;background:#fff!important;border-right:1px solid #E6E6E6!important;border-bottom:0!important}
+.select-wrapper select{width:100%!important;height:52px!important;color:#3B3B3B!important;font-size:15px!important}
+.main-input{grid-column:1 / span 2!important;grid-row:2!important;width:100%!important;height:56px!important;background:#fff!important;border:0!important;border-top:1px solid #E6E6E6!important;padding:0 16px!important;font-size:16px!important}
+.login-button{height:54px!important;border-radius:12px!important;margin-top:4px!important}
+.redirect-notice{font-size:13px!important;margin:2px 0 10px 2px!important}
+.pin-link{font-size:14px!important;color:#3B3B3B!important;margin-bottom:16px!important}
+}
