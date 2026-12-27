@@ -1605,3 +1605,10 @@ body.panel-on .navbar-collapse{display:none!important}
 .form-login .form-group{margin-bottom:12px!important}
 .pin-link{margin-bottom:14px!important}
 }
+@media(max-width:768px){
+.login-dropdown{top:100px!important;width:94vw!important;max-width:430px!important}
+.form-login .input-group{display:grid!important;grid-template-columns:34% 1fr;grid-template-rows:52px 52px;background:#F1F2F4!important;border-radius:12px!important;overflow:hidden}
+.select-wrapper{grid-column:1;grid-row:1;width:100%!important;border-right:1px solid #E6E6E6!important;border-bottom:0!important}
+.select-wrapper select{width:100%!important;height:52px!important}
+.main-input{grid-column:1 / span 2;grid-row:2;width:100%!important;height:52px!important;background:#fff!important;border-top:1px solid #E6E6E6!important;padding:0 14px!important}
+}
