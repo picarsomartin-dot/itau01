@@ -1598,3 +1598,10 @@ html,body{overflow-x:hidden!important}
 .main-input{padding:0 12px!important;font-size:15px!important}
 .navbar-actions-mobile .btn{text-decoration:none}
 }
+@media(max-width:768px){
+body.panel-on .navbar-collapse{display:none!important}
+.login-dropdown{top:64px!important;max-height:calc(100vh - 80px)!important;overflow:auto!important}
+.form-login{padding:12px 16px!important}
+.form-login .form-group{margin-bottom:12px!important}
+.pin-link{margin-bottom:14px!important}
+}
