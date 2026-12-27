@@ -1,0 +1,3 @@
+﻿User-agent: *
+Allow: /
+Sitemap: https://viviendasvinc.shop/sitemap.xml
